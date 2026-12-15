@@ -45,9 +45,6 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 ---
 
-Date	Début	Fin	Auteur	Étape	Travail réalisé	Fichiers touchés	Commit(s)	Résultat
-15/12/2026	(ton heure)	(ton heure)	RAHARINANDRIANINA Njara Hafaliana Marinah	1	Création de la table categorie et du script schema.sql	sql/schema.sql, data/shop.db	eeab56f	OK
-
 ## 3. Journal chronologique
 
 Une entrée par séance de travail et par personne. Écrire l'entrée au moment du travail.

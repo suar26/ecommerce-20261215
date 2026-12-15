@@ -4,3 +4,8 @@ function produits_par_categorie($idCategorie) {
     $requete->execute([$idCategorie]);
     return $requete->fetchAll();
 }
+function fiche_produit($id) {
+    $requete = Flight::db()->prepare('SELECT * FROM produit WHERE id = ?');
+    $requete->execute([$id]);
+    return $requete->fetch();
+}
