@@ -34,7 +34,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Soaraza | Claude.ai | terminé |  |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Soaraza | Claude.ai | terminé | 8c2b1dd |
 | 1 | Table `categorie`, menu issu de la base | Marinah | PDF | terminé | c557a60 |
 | 2 | Table `produit`, liste des produits d'une catégorie | Soaraza | pdf | termié |dd8e202 |
 | 3 | Fiche produit | | | | |
@@ -45,13 +45,18 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 ---
 
+Date	Début	Fin	Auteur	Étape	Travail réalisé	Fichiers touchés	Commit(s)	Résultat
+15/12/2026	(ton heure)	(ton heure)	RAHARINANDRIANINA Njara Hafaliana Marinah	1	Création de la table categorie et du script schema.sql	sql/schema.sql, data/shop.db	eeab56f	OK
+
 ## 3. Journal chronologique
 
 Une entrée par séance de travail et par personne. Écrire l'entrée au moment du travail.
 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
-| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
+| 15/12/2026 | 15:00 | 15:30 | Soaraza MANAGNAZY | 0 | Installation | `app/views/partials/header.php`, `app/views/partials/footer.php` | `8c2b1dd` | OK |
+| 15/12/2026 | 15:15 | 16:30 | Marinah RAHARINANDRIANINA | 1 | Création de `categorie' | `sql/schema.sql` | `c557a60` | OK |
+| 15/12/2026 | 15:00 | 15:30 | Soaraza MANAGNAZY | 0 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
 | | | | | | | | | |
 | | | | | | | | | |
 | | | | | | | | | |
