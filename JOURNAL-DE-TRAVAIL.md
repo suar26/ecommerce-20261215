@@ -14,7 +14,7 @@
 | Date du TD | 15/12/2026 |
 | Dépôt Git (URL) | https://github.com/suar26/ecommerce-20261215 |
 | Branche rendue | `main` |
-| Dernier commit rendu (hash) | |
+| Dernier commit rendu (hash) | dd8e202|
 | Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/suar26/ecommerce-20261215 |
 
 ### Membres du groupe
@@ -36,7 +36,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Soaraza | Claude.ai | terminé |  |
 | 1 | Table `categorie`, menu issu de la base | Marinah | PDF | terminé | c557a60 |
-| 2 | Table `produit`, liste des produits d'une catégorie | | | | |
+| 2 | Table `produit`, liste des produits d'une catégorie | Soaraza | pdf | termié |dd8e202 |
 | 3 | Fiche produit | | | | |
 | 4 | Backoffice : ajout et liste | | | | |
 | 5 | Backoffice : modification | | | | |
@@ -66,7 +66,7 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
+- **Date et heure :*Comment inserer *
 - **Auteur :** Prénom NOM
 - **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
 - **Étape concernée :**
@@ -141,6 +141,9 @@ Coller ici le résultat de la commande suivante, exécutée à la fin du TD :
 ```text
 git shortlog -sne --all
 ```
+4  suar26 <smanagnazy@mail.com>
+     2  Njara-Marinah <marinahp25s@gmail.com>
+
 
 | Membre | Nombre de commits | Part estimée du travail (%) | Parties réalisées |
 |---|---|---|---|
@@ -162,14 +165,15 @@ git shortlog -sne --all
 
 | Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
 |---|---|---|
-| 0 | | |
-| 1 | | |
-| 2 | | |
+| 0 | oui |
+| 1 | oui | C'est fait |
+| 2 | oui | C'est fait |
 | 3 | | |
 | 4 | | |
 | 5 | | |
 | 6 | | |
 | 7 | | |
+
 
 ---
 
