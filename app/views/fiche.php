@@ -1,4 +1,23 @@
+<style>
+.quantity input.qty {
+    width: 90px !important;
+    padding: 0 !important;
+    text-align: center !important;
+}
+</style>
 ```php
+<div class="page-heading" id="top">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="inner-content">
+                    <h2><?= htmlspecialchars($produit['nom']) ?></h2>
+                    <span>Fiche produit</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
 <section class="section" id="product">
     <div class="container">
         <div class="row">
@@ -7,7 +26,7 @@
             <div class="col-lg-8">
                 <div class="left-images">
                     <img
-                        src="<?= htmlspecialchars($produit['photo']) ?>"
+                        src="/assets/images/<?= htmlspecialchars($produit['photo']) ?>"
                         alt="<?= htmlspecialchars($produit['nom']) ?>"
                         style="width: 100%; height: 500px; object-fit: cover;">
                 </div>
@@ -79,4 +98,22 @@
         </div>
     </div>
 </section>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    var prix = <?= (float) $produit['prix'] ?>;
+    var champ = document.querySelector('input[name="quantity"]');
+    var total = document.getElementById('total');
+
+    function majTotal() {
+        var q = parseInt(champ.value) || 1;
+        total.textContent = (prix * q).toLocaleString('fr-FR') + ' Ar';
+    }
+
+    document.querySelectorAll('.plus, .minus').forEach(function (bouton) {
+        bouton.addEventListener('click', function () { setTimeout(majTotal, 0); });
+    });
+    champ.addEventListener('input', majTotal);
+});
+</script>
+
 ```
